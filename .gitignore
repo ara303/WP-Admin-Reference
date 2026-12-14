@@ -26,3 +26,6 @@ wp-cli.local.yml
 /web/app/themes/wpadminref/.gitignore
 
 sql/local.sql
+
+# DDEV-specific
+.ddev/

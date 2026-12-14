@@ -26,7 +26,7 @@
 					</div>
 					<div class="wp-menu-name">
 						<?php echo esc_html( $section['title'] ); ?>
-						<?php if ( $section['counter'] ) : ?>
+						<?php if ( isset( $section['counter'] ) ) : ?>
 						<span class="update-plugins count-<?php echo esc_html( $section['counter'] ); ?>">
 							<span class="plugin-count"><?php echo esc_html( $section['counter'] ); ?></span>
 						</span>

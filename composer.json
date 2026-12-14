@@ -18,30 +18,24 @@
       "composer/installers": true,
       "roots/wordpress-core-installer": true
     },
-    "preferred-install": "dist"
+    "preferred-install": "dist",
+    "optimize-autoloader": true,
+    "sort-packages": true
   },
   "repositories": [
     {
       "type": "composer",
       "url": "https://wpackagist.org"
-    },
-    {
-      "type": "composer",
-      "url": "https://composer.deliciousbrains.com"
-    },
-    {
-      "type": "composer",
-      "url": "https://packages.bracketspace.com/satispress/"
     }
   ],
   "require": {
-    "php": ">=7.1",
-    "composer/installers": "^1.4",
-    "vlucas/phpdotenv": "^3.0.0",
-    "oscarotero/env": "^1.1.0",
-    "roots/wordpress": "*",
-    "roots/wp-config": "1.0.0",
-    "roots/wp-password-bcrypt": "1.0.0",
+    "php": ">=8.3",
+    "composer/installers": "^2.0",
+    "vlucas/phpdotenv": "^5.0",
+    "oscarotero/env": "^2.0",
+    "roots/wordpress": "7.2",
+    "roots/wp-config": "^1.0",
+    "roots/bedrock-autoloader": "^1.0",
     "wpackagist-plugin/super-progressive-web-apps": "*",
     "wpackagist-plugin/spinupwp": "*"
   },
@@ -52,5 +46,7 @@
       "web/app/themes/{$name}/": ["type:wordpress-theme"]
     },
     "wordpress-install-dir": "web/wp"
-  }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
 }

@@ -25,11 +25,11 @@ add_action( 'wp_enqueue_scripts', function() {
 	wp_enqueue_style( 'wp-pointer' );
 	wp_enqueue_style( 'widgets' );
 	wp_enqueue_style( 'colors' );
-	wp_enqueue_style( 'prism-okaidia', get_theme_file_uri( '/node_modules/prismjs/themes/prism-okaidia.css' ), array(), '1.0.0', all );
-	wp_enqueue_style( 'prism-toolbar', get_theme_file_uri( '/node_modules/prismjs/plugins/toolbar/prism-toolbar.css' ), array(), '1.0.0', all );
-	wp_enqueue_style( 'prism-line-numbers', get_theme_file_uri( '/node_modules/prismjs/plugins/line-numbers/prism-line-numbers.css' ), array(), '1.0.0', all );
-	wp_enqueue_style( 'prism-unescaped-markup', get_theme_file_uri( '/node_modules/prismjs/plugins/unescaped-markup/prism-unescaped-markup.css' ), array(), '1.0.0', all );
-	wp_enqueue_style( 'wpadminref-styles', get_theme_file_uri( '/assets/styles/main.css' ), array(), filemtime( get_theme_file_uri( '/assets/styles/main.css' ) ), all );
+	wp_enqueue_style( 'prism-okaidia', get_theme_file_uri( '/node_modules/prismjs/themes/prism-okaidia.css' ), array(), '1.0.0', 'all' );
+	wp_enqueue_style( 'prism-toolbar', get_theme_file_uri( '/node_modules/prismjs/plugins/toolbar/prism-toolbar.css' ), array(), '1.0.0', 'all' );
+	wp_enqueue_style( 'prism-line-numbers', get_theme_file_uri( '/node_modules/prismjs/plugins/line-numbers/prism-line-numbers.css' ), array(), '1.0.0', 'all' );
+	wp_enqueue_style( 'prism-unescaped-markup', get_theme_file_uri( '/node_modules/prismjs/plugins/unescaped-markup/prism-unescaped-markup.css' ), array(), '1.0.0', 'all' );
+	wp_enqueue_style( 'wpadminref-styles', get_theme_file_uri( '/assets/styles/main.css' ), array(), filemtime( get_theme_file_path( '/assets/styles/main.css' ) ), 'all' );
 } );
 
 add_action( 'wp_enqueue_scripts', function() {
@@ -65,18 +65,18 @@ add_action( 'wp_enqueue_scripts', function() {
 	wp_enqueue_script( 'thickbox' );
 	wp_enqueue_script( 'shortc' );
 	wp_enqueue_script( 'menuspy', get_theme_file_uri( '/node_modules/menuspy/dist/menuspy.min.js' ), array( 'jquery' ), '1.3.0', true );
-	wp_enqueue_script( 'clipboard', get_theme_file_uri( '/node_modules/clipboard/dist/clipboard.min.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/clipboard/dist/clipboard.min.js' ) ), true );
-	wp_enqueue_script( 'prismjs', get_theme_file_uri( '/node_modules/prismjs/prism.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/prism.js' ) ), true );
-	wp_enqueue_script( 'prismjs-components', get_theme_file_uri( '/node_modules/prismjs/components.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/components.js' ) ), true );
-	wp_enqueue_script( 'prism-markup-templating', get_theme_file_uri( '/node_modules/prismjs/components/prism-markup-templating.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/components/prism-markup-templating.js' ) ), true );
-	wp_enqueue_script( 'prismjs-components-php', get_theme_file_uri( '/node_modules/prismjs/components/prism-php.min.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/components/prism-php.min.js' ) ), true );
-	wp_enqueue_script( 'prism-toolbar', get_theme_file_uri( '/node_modules/prismjs/plugins/toolbar/prism-toolbar.min.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/plugins/toolbar/prism-toolbar.min.js' ) ), true );
-	wp_enqueue_script( 'prismjs-line-numbers', get_theme_file_uri( '/node_modules/prismjs/plugins/line-numbers/prism-line-numbers.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/plugins/line-numbers/prism-line-numbers.js' ) ), true );
-	wp_enqueue_script( 'prism-normalize-whitespace', get_theme_file_uri( '/node_modules/prismjs/plugins/normalize-whitespace/prism-normalize-whitespace.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/plugins/normalize-whitespace/prism-normalize-whitespace.js' ) ), true );
-	wp_enqueue_script( 'prism-copy-to-clipboard', get_theme_file_uri( '/node_modules/prismjs/plugins/copy-to-clipboard/prism-copy-to-clipboard.min.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/plugins/copy-to-clipboard/prism-copy-to-clipboard.min.js' ) ), true );
-	wp_enqueue_script( 'prism-unescaped-markup', get_theme_file_uri( '/node_modules/prismjs/plugins/unescaped-markup/prism-unescaped-markup.min.js' ), array(), filemtime( get_theme_file_uri( '/node_modules/prismjs/plugins/unescaped-markup/prism-unescaped-markup.min.js' ) ), true );
-	wp_enqueue_script( 'sectionMenu', get_theme_file_uri( '/assets/scripts/functions/sectionMenu.js' ), array(), filemtime( get_theme_file_uri( '/assets/scripts/functions/sectionMenu.js' ) ), true );
-	wp_enqueue_script( 'wpadminref-script', get_theme_file_uri( '/assets/scripts/main.js' ), array(), filemtime( get_theme_file_uri( '/assets/scripts/main.js' ) ), true );
+	wp_enqueue_script( 'clipboard', get_theme_file_uri( '/node_modules/clipboard/dist/clipboard.min.js' ), array(), filemtime( get_theme_file_path( '/node_modules/clipboard/dist/clipboard.min.js' ) ), true );
+	wp_enqueue_script( 'prismjs', get_theme_file_uri( '/node_modules/prismjs/prism.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/prism.js' ) ), true );
+	wp_enqueue_script( 'prismjs-components', get_theme_file_uri( '/node_modules/prismjs/components.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/components.js' ) ), true );
+	wp_enqueue_script( 'prism-markup-templating', get_theme_file_uri( '/node_modules/prismjs/components/prism-markup-templating.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/components/prism-markup-templating.js' ) ), true );
+	wp_enqueue_script( 'prismjs-components-php', get_theme_file_uri( '/node_modules/prismjs/components/prism-php.min.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/components/prism-php.min.js' ) ), true );
+	wp_enqueue_script( 'prism-toolbar', get_theme_file_uri( '/node_modules/prismjs/plugins/toolbar/prism-toolbar.min.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/plugins/toolbar/prism-toolbar.min.js' ) ), true );
+	wp_enqueue_script( 'prismjs-line-numbers', get_theme_file_uri( '/node_modules/prismjs/plugins/line-numbers/prism-line-numbers.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/plugins/line-numbers/prism-line-numbers.js' ) ), true );
+	wp_enqueue_script( 'prism-normalize-whitespace', get_theme_file_uri( '/node_modules/prismjs/plugins/normalize-whitespace/prism-normalize-whitespace.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/plugins/normalize-whitespace/prism-normalize-whitespace.js' ) ), true );
+	wp_enqueue_script( 'prism-copy-to-clipboard', get_theme_file_uri( '/node_modules/prismjs/plugins/copy-to-clipboard/prism-copy-to-clipboard.min.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/plugins/copy-to-clipboard/prism-copy-to-clipboard.min.js' ) ), true );
+	wp_enqueue_script( 'prism-unescaped-markup', get_theme_file_uri( '/node_modules/prismjs/plugins/unescaped-markup/prism-unescaped-markup.min.js' ), array(), filemtime( get_theme_file_path( '/node_modules/prismjs/plugins/unescaped-markup/prism-unescaped-markup.min.js' ) ), true );
+	wp_enqueue_script( 'sectionMenu', get_theme_file_uri( '/assets/scripts/functions/sectionMenu.js' ), array(), filemtime( get_theme_file_path( '/assets/scripts/functions/sectionMenu.js' ) ), true );
+	wp_enqueue_script( 'wpadminref-script', get_theme_file_uri( '/assets/scripts/main.js' ), array(), filemtime( get_theme_file_path( '/assets/scripts/main.js' ) ), true );
 } );
 
 add_filter( 'wpadminref/sections', function( $sections ) {
