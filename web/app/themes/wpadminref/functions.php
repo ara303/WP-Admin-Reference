@@ -195,3 +195,94 @@ function custom_post_type() {
 
 }
 add_action( 'init', 'custom_post_type', 0 );
+
+/**
+ * Disable REST API
+ */
+remove_action( 'wp_head', 'rest_output_link_wp_head' );
+remove_action( 'wp_head', 'wp_oembed_add_discovery_links' );
+remove_action( 'template_redirect', 'rest_output_link_header', 11 );
+function wpadminref_disable_rest_api( $errors ) {
+	if( is_wp_error( $errors ) ) {
+		return $errors;
+	}
+	
+	if( ! is_user_logged_in() ) {
+		return new WP_Error( 'rest_api_disabled', 'REST API disabled.', array( 'status' => 401 ) );
+	}
+	
+	return $errors;
+}
+add_filter( 'rest_authentication_errors', 'wpadminref_disable_rest_api' );
+
+/**
+ * Disable XMLRPC
+ */
+add_filter( 'xmlrpc_enabled', '__return_false' );
+remove_action( 'wp_head', 'rsd_link' );
+
+/**
+ * Disable emojis
+ */
+function wpadminref_disable_emojis() {
+	remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+	remove_action( 'admin_print_scripts', 'print_emoji_detection_script' );
+	remove_action( 'wp_print_styles', 'print_emoji_styles' );
+	remove_action( 'admin_print_styles', 'print_emoji_styles' ); 
+	remove_filter( 'the_content_feed', 'wp_staticize_emoji' );
+	remove_filter( 'comment_text_rss', 'wp_staticize_emoji' ); 
+	remove_filter( 'wp_mail', 'wp_staticize_emoji_for_email' );
+	add_filter( 'tiny_mce_plugins', 'wpadminref_disable_emojis_tinymce' );
+	add_filter( 'wp_resource_hints', 'wpadminref_disable_emojis_remove_dns_prefetch', 10, 2 );
+}
+add_action( 'init', 'wpadminref_disable_emojis' );
+
+/**
+ * Filter function used to remove the tinymce emoji plugin
+ */
+function wpadminref_disable_emojis_tinymce( $plugins ) {
+	if ( is_array( $plugins ) ) {
+		return array_diff( $plugins, array( 'wpemoji' ) );
+	} else {
+		return array();
+	}
+}
+
+/**
+ * Remove emoji CDN hostname from DNS prefetching hints
+ */
+function wpadminref_disable_emojis_remove_dns_prefetch( $urls, $relation_type ) {
+	if ( 'dns-prefetch' == $relation_type ) {
+		$emoji_svg_url = apply_filters( 'emoji_svg_url', 'https://s.w.org/images/core/emoji/2/svg/' );
+		$urls = array_diff( $urls, array( $emoji_svg_url ) );
+	}
+	return $urls;
+}
+
+/**
+ * Disable oEmbed
+ */
+function wpadminref_disable_all_oembed() {
+    remove_action( 'rest_api_init', 'wp_oembed_register_route' );
+    add_filter( 'embed_oembed_discover', '__return_false' );
+    remove_filter( 'oembed_dataparse', 'wp_filter_oembed_result', 10 );
+    remove_action( 'wp_head', 'wp_oembed_add_discovery_links' );
+    remove_action( 'wp_head', 'wp_oembed_add_host_js' );
+    add_filter( 'tiny_mce_plugins', 'wpadminref_disable_oembed_tiny_mce_plugin' );
+    add_filter( 'rewrite_rules_array', 'wpadminref_disable_oembed_rewrites' );
+    remove_filter( 'pre_oembed_result', 'wp_filter_pre_oembed_result', 10 );
+}
+add_action( 'init', 'wpadminref_disable_all_oembed', 9999 );
+
+function wpadminref_disable_oembed_tiny_mce_plugin( $plugins ) {
+    return array_diff( $plugins, array( 'wpembed' ) );
+}
+
+function wpadminref_disable_oembed_rewrites( $rules ) {
+    foreach ( $rules as $rule => $rewrite ) {
+        if ( false !== strpos( $rewrite, 'embed=true' ) ) {
+            unset( $rules[ $rule ] );
+        }
+    }
+    return $rules;
+}
