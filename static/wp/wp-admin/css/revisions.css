@@ -554,7 +554,7 @@ div.revisions-controls > .wp-slider > .ui-slider-handle {
  */
 @media print, (min-resolution: 120dpi) {
 	.revision-tick.completed-false {
-		background-image: url(https://wpadminref-bs.ddev.site/wp/wp-admin/images/spinner-2x.gif);
+		background-image: url(https://ara303.github.io/WP-Admin-Reference-1/wp/wp-admin/images/spinner-2x.gif);
 	}
 }
 

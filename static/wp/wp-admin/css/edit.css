@@ -367,14 +367,14 @@ form#tags-filter {
 }
 
 #content-resize-handle {
-	background: transparent url(https://wpadminref-bs.ddev.site/wp/wp-admin/images/resize.gif) no-repeat scroll right bottom;
+	background: transparent url(https://ara303.github.io/WP-Admin-Reference-1/wp/wp-admin/images/resize.gif) no-repeat scroll right bottom;
 	width: 12px;
 	cursor: row-resize;
 }
 
 /*rtl:ignore*/
 .rtl #content-resize-handle {
-	background-image: url(https://wpadminref-bs.ddev.site/wp/wp-admin/images/resize-rtl.gif);
+	background-image: url(https://ara303.github.io/WP-Admin-Reference-1/wp/wp-admin/images/resize-rtl.gif);
 	background-position: left bottom;
 }
 
@@ -1789,14 +1789,14 @@ table.links-table {
 	(min-resolution: 120dpi) {
 	#content-resize-handle,
 	#post-body .wp_themeSkin .mceStatusbar a.mceResize {
-		background: transparent url(https://wpadminref-bs.ddev.site/wp/wp-admin/images/resize-2x.gif) no-repeat scroll right bottom;
+		background: transparent url(https://ara303.github.io/WP-Admin-Reference-1/wp/wp-admin/images/resize-2x.gif) no-repeat scroll right bottom;
 		background-size: 11px 11px;
 	}
 
 	/*rtl:ignore*/
 	.rtl #content-resize-handle,
 	.rtl #post-body .wp_themeSkin .mceStatusbar a.mceResize {
-		background-image: url(https://wpadminref-bs.ddev.site/wp/wp-admin/images/resize-rtl-2x.gif);
+		background-image: url(https://ara303.github.io/WP-Admin-Reference-1/wp/wp-admin/images/resize-rtl-2x.gif);
 		background-position: left bottom;
 	}
 }

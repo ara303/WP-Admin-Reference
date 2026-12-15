@@ -848,7 +848,7 @@ p.search-box .button {
 
 input[type="text"].ui-autocomplete-loading,
 input[type="email"].ui-autocomplete-loading {
-	background-image: url(https://wpadminref-bs.ddev.site/wp/wp-admin/images/loading.gif);
+	background-image: url(https://ara303.github.io/WP-Admin-Reference-1/wp/wp-admin/images/loading.gif);
 	background-repeat: no-repeat;
 	background-position: right 5px center;
 	visibility: visible;
