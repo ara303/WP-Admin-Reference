@@ -37,9 +37,14 @@
 		<?php
 	}
 	?>
+
 			<li id="collapse-menu" class="hide-if-no-js">
-				<button type="button" id="collapse-button" aria-label="Collapse Main menu" aria-expanded="true">
-					<span class="collapse-button-icon" aria-hidden="true"></span><span class="collapse-button-label">Collapse menu</span>
+				<button type="button" id="collapse-button" aria-label="Collapse Main menu" aria-expanded="true"><span class="collapse-button-icon" aria-hidden="true">
+					<svg aria-hidden="true" focusable="false" height="24" width="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="fill: none" stroke="currentColor" stroke-width="1.5">
+						<path d="M14 6.5L9 12L14 17.5"></path>
+					</svg>
+					</span>
+					<span class="collapse-button-label">Collapse Menu</span>
 				</button>
 			</li>
 		</ul>
