@@ -13,6 +13,9 @@
 	</header>
 	<div class="section-content">
 		<div class="dashicons-box large-text">
+			<p>In newer versions of WP, <a href="https://wordpress.github.io/gutenberg/?path=/story/icons-icon--library" target="_blank">@wordpress/icons</a> replaces Dashicons, which can be rendered in PHP with <a href="https://developer.wordpress.org/reference/functions/wp_get_icon/" target="_blank">wp_get_icon()</a>.</p>
+			<br>
+
 			<p class="text-center">Dashicons are over 250 icons, that can cover most, if not all of your needs!</p>
 			<br/>
 			<p>

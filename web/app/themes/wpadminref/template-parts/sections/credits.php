@@ -10,13 +10,16 @@
 <section class="section section-credits" id="credits">
 	<div class="section-content large-text d-flex flex-column justify-content-center h-100">
 		<h1 class="big-title">Credits</h1>
-		<p>This website was made with love by</p>
+		<p>Updated to support newer versions of WordPress by <a href="https://github.com/ara303">ara303</a>.</p>
+		<br>
+		<p>Originally created by</p>
 		<p>
 			<a href="https://bracketspace.com/" target="_blank" class="logo-link">
 				<img src="<?php echo esc_url( get_theme_file_uri( '/assets/images/bracketspace-logo.svg' ) ); ?>" width="300" alt="Quality WordPress Plugins">
 			</a>
 		</p>
 		<hr/>
+		<?php /*
 		<h3>
 			Like it? Share it:
 		</h3>
@@ -41,5 +44,6 @@
 				</a>
 			</div>
 		</div>
+		*/ ?>
 	</div>
 </section>

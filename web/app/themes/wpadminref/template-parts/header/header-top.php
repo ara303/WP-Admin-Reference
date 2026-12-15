@@ -17,9 +17,11 @@
 					<span class="screen-reader-text">BracketSpace</span>
 				</a>
 				<div class="ab-sub-wrapper">
+					<?php /*
 					<ul id="wp-admin-bar-wp-logo-default" class="ab-submenu">
 						<li id="wp-admin-bar-about"><a class="ab-item" href="https://bracketspace.com">BracketSpace</a></li>
 					</ul>
+					*/ ?>
 					<ul id="wp-admin-bar-wp-logo-external" class="ab-sub-secondary ab-submenu">
 						<li id="wp-admin-bar-wporg"><a class="ab-item" href="https://wordpress.org/">WordPress.org</a></li>
 						<li id="wp-admin-bar-documentation"><a class="ab-item" href="https://codex.wordpress.org/">Documentation</a></li>
@@ -36,6 +38,7 @@
 				<a class="ab-item" aria-haspopup="true" href="javascript:void(0)">Howdy,  <span class="display-name">developer</span><img alt="" src="https://secure.gravatar.com/avatar/743a121d82b6e389daaaf5aef6f11607?s=26&amp;d=mm&amp;r=g" srcset="https://secure.gravatar.com/avatar/743a121d82b6e389daaaf5aef6f11607?s=52&amp;d=mm&amp;r=g 2x" class="avatar avatar-26 photo" height="26" width="26"></a>
 			</li>
 		</ul>
+		<?php /*
 		<ul class="share-buttons-top">
 			<div class="share-buttons">
 				<div class="share-button">
@@ -59,5 +62,6 @@
 				</div>
 			</div>
 		</ul>
+		*/ ?>
 	</div>
 </div>
