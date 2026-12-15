@@ -6,7 +6,8 @@ ESCAPED_ORIGIN='https:\\/\\/wpadminref-bs.ddev.site'   # JSON-escaped form
 
 rm -rf static
 
-wget --directory-prefix=static --mirror --page-requisites --convert-links \
+wget -e robots=off \
+     --directory-prefix=static --mirror --page-requisites --convert-links \
      --adjust-extension --no-parent --no-host-directories \
      "$ORIGIN/" || true   # wget exits non-zero on any single 404; check output instead
 
