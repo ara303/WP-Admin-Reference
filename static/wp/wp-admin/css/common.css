@@ -2797,11 +2797,11 @@ div.star-holder {
 	position: relative;
 	height: 17px;
 	width: 100px;
-	background: url(../images/stars.png%3Fver=20121108) repeat-x bottom left;
+	background: url(../images/stars.png) repeat-x bottom left;
 }
 
 div.star-holder .star-rating {
-	background: url(../images/stars.png%3Fver=20121108) repeat-x top left;
+	background: url(../images/stars.png) repeat-x top left;
 	height: 17px;
 	float: left;
 }
@@ -4064,7 +4064,7 @@ img {
 	/* Back-compat for pre-3.8 */
 	div.star-holder,
 	div.star-holder .star-rating {
-		background: url(../images/stars-2x.png%3Fver=20121108) repeat-x bottom left;
+		background: url(../images/stars-2x.png) repeat-x bottom left;
 		background-size: 21px 37px;
 	}
 
