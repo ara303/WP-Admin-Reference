@@ -1,7 +1,10 @@
-WIP on more of this...
+# STATUS: WIP
 
-For now:
+This fork aims to make the WP-Admin-Reference repo from BracketSpace work indefinitely by running it locally as a full LAMP (or similar) stack but compiling to a static site for permanent hosting. 
 
+It is a work-in-progress project at the moment.
+
+[View the static WP-Admin Reference site.](https://ara303.github.io/WP-Admin-Reference)
 
 ## Static site builds
 
