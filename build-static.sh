@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ORIGIN="https://wpadminref-bs.ddev.site"
-ESCAPED_ORIGIN='https:\\/\\/wpadminref-bs.ddev.site'   # JSON-escaped form
+ORIGIN="https://wpar.ddev.site"
+ESCAPED_ORIGIN='https:\\/\\/wpar.ddev.site'   # JSON-escaped form
 
 rm -rf static
 

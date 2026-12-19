@@ -19,7 +19,7 @@
 				<a href="javascript:void(0)" class="button button-small button-primary">Primary Small</a> 
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;a href=&quot;#&quot; class=&quot;button button-small button-primary&quot;&gt;Primary Small&lt;/a&gt;
 					</code>
@@ -33,7 +33,7 @@
 				<a href="javascript:void(0)" class="button button-small button-secondary">Secondary Small</a>
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;a href=&quot;#&quot; class=&quot;button button-small button-secondary&quot;&gt;Secondary Small&lt;/a&gt;
 					</code>
@@ -45,7 +45,7 @@
 			<div><p>Primary Button</p></div>
 			<div><a href="javascript:void(0)" class="button button-primary">Primary Button</a></div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;a href=&quot;#&quot; class=&quot;button button-primary&quot;&gt;Primary Button&lt;/a&gt;
 					</code>
@@ -57,7 +57,7 @@
 			<div><p>Secondary Button</p></div>
 			<div><a href="javascript:void(0)" class="button button-secondary">Secondary Button</a></div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;a href=&quot;#&quot; class=&quot;button button-secondary&quot;&gt;Secondary Button&lt;/a&gt;
 					</code>
@@ -69,7 +69,7 @@
 			<div><p>Hero Primary Button</p></div>
 			<div><a href="javascript:void(0)" class="button button-primary button-hero">Hero Primary Button</a></div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;a href=&quot;#&quot; class=&quot;button button-primary button-hero&quot;&gt;Hero Primary Button&lt;/a&gt;
 					</code>
@@ -81,7 +81,7 @@
 			<div><p>Hero Secondary Button</p></div>
 			<div><a href="javascript:void(0)" class="button button-hero">Hero Secondary Button</a></div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;a href=&quot;#&quot; class=&quot;button button-hero&quot;&gt;Hero Secondary Button&lt;/a&gt;
 					</code>

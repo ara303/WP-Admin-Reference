@@ -24,7 +24,7 @@
 	<div class="section-content">
 		<div class="block">
 			<p>Counter in HTML</p>
-			<script type="text/plain" class="language-markup">
+			<script type="text/plain" class="line-numbers language-markup">
 				<span class="update-plugins count-2">
 					<span class="plugin-count">2</span>
 				</span>
@@ -33,7 +33,7 @@
 
 		<div class="block">
 			<p>Counter for CPT</p>
-			<script type="text/plain" class="language-php">
+			<script type="text/plain" class="line-numbers language-php">
 				$number    = 2; // Query here.
 				$post_type = get_post_type_object( 'cpt-slug' );
 
@@ -45,4 +45,3 @@
 		</div>
 	</div>
 </section>
-

@@ -133,7 +133,7 @@
 			<div class="grid-column column-code">
 				<h3>Static HTML Code</h3>
 				<div class="h-500">
-					<script type="text/plain" class="language-markup">
+					<script type="text/plain" class="line-numbers language-markup">
 						<table class="wp-list-table widefat fixed striped posts">
 							<thead>
 								<tr>

@@ -27,14 +27,14 @@
 				<span class="dashicons dashicons-images-alt2"></span>
 			</p>
 			<h3>You can use it as HTML...</h3>
-			<pre class="line-numbers language-markup">
+			<pre class="language-markup">
 				<code class="language-markup">
 					&lt;span class=&quot;dashicons dashicons-format-status&quot;&gt;&lt;/span&gt;
 				</code>
 			</pre>
 
 			<h3>...or in CSS...</h3>
-			<pre class="line-numbers language-css">
+			<pre class="language-css">
 				<code>
 					content: "\f130";
 				</code>

@@ -23,7 +23,7 @@
 				<img src="<?php echo esc_url( get_admin_url() . 'images/spinner.gif' ); ?>" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;span class=&quot;spinner is-active&quot;&gt;&lt;/span&gt;
 					</code>
@@ -39,7 +39,7 @@
 				<img src="<?php echo esc_url( get_admin_url() . 'images/spinner.gif' ); ?>" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( get_admin_url() . 'images/spinner.gif' ); ?&gt;&quot; /&gt;
 					</code>
@@ -55,7 +55,7 @@
 				<img src="<?php echo esc_url( get_admin_url() . 'images/loading.gif' ); ?>" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( get_admin_url() . 'images/loading.gif' ); ?&gt;&quot; /&gt;
 					</code>
@@ -71,7 +71,7 @@
 				<img src="<?php echo esc_url( get_admin_url() . 'images/wpspin_light.gif' ); ?>" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( get_admin_url() . 'images/wpspin_light.gif' ); ?&gt;&quot; /&gt;
 					</code>
@@ -87,7 +87,7 @@
 				<img src="<?php echo esc_url( includes_url() . 'js/tinymce/skins/lightgray/img//loader.gif' ); ?>" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( includes_url() . 'js/tinymce/skins/lightgray/img//loader.gif' ); ?&gt;&quot; /&gt;
 					</code>
@@ -103,7 +103,7 @@
 				<img src="<?php echo esc_url( includes_url() . 'js/thickbox/loadingAnimation.gif' ); ?>" class="img-fluid" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( includes_url() . 'js/thickbox/loadingAnimation.gif' ); ?&gt;&quot; /&gt;
 					</code>
@@ -121,7 +121,7 @@
 				<img src="<?php echo esc_url( get_admin_url() . 'images/spinner-2x.gif' ); ?>" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( get_admin_url() . 'images/spinner-2x.gif' ); ?&gt;&quot; /&gt;
 					</code>
@@ -137,7 +137,7 @@
 				<img src="<?php echo esc_url( get_admin_url() . 'images/wpspin_light-2x.gif' ); ?>" class="img-fluid" />
 			</div>
 			<div>
-				<pre class="line-numbers language-markup">
+				<pre class="language-markup">
 					<code class="language-markup">
 						&lt;img src=&quot;&lt;?php echo esc_url( get_admin_url() . 'images/wpspin_light-2x.gif' ); ?&gt;&quot; /&gt;
 					</code>

@@ -10,7 +10,7 @@
 <section class="section section-credits" id="credits">
 	<div class="section-content large-text d-flex flex-column justify-content-center h-100">
 		<h1 class="big-title">Credits</h1>
-		<p>Updated to support newer versions of WordPress by <a href="https://github.com/ara303">ara303</a>.</p>
+		<p>Updated to support newer versions of WordPress by <a href="https://github.com/ara303">ara303</a>. Check out the <a href="https://github.com/ara303/WP-Admin-Reference/">repo</a>.</p>
 		<br>
 		<p>Originally created by</p>
 		<p>

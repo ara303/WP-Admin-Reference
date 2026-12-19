@@ -286,3 +286,10 @@ function wpadminref_disable_oembed_rewrites( $rules ) {
     }
     return $rules;
 }
+
+/**
+ * Disable WP Admin Bar 
+ * 
+ * Hide the real one because we have a recreation.
+ */
+add_filter( 'show_admin_bar', '__return_false' );
